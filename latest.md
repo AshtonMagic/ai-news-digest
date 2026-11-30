@@ -1,175 +1,184 @@
-# AI 新闻日报 · 2026-11-29
+# AI 新闻日报 · 2026-11-30
 
-> 共收录 30 篇，来自 2 个源（Hacker News · The Verge AI）
-
----
-## 2026-11-29 01:59 · Hacker News
-### [AI bots wreak havoc with UK restaurant bookings](https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse)
+> 共收录 31 篇，来自 2 个源（Hacker News · The Verge AI）
 
 ---
-
-## 2026-11-28 23:42 · Hacker News
-### [Florida Man Gets 47 Months for AI Streamer Impersonation Crypto Scam](https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer)
+## 2026-11-30 02:38 · Hacker News
+### [Show HN: InkFolio – Handwritten notes app with AI for iPad and iPhone](https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573)
+Handwritten notes and planners Free · In‑App Purchases · Designed for iPad. Not verified for macOS.
 
 ---
 
-## 2026-11-28 23:19 · Hacker News
-### [AI may soon change what it means to be a theoretical physicist](https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/)
-Shut up and calculate Frontier AI is already solving problems that once took top physicists a full day.
+## 2026-11-30 01:32 · Hacker News
+### [We Built an AI Coworker at YC That You Can Use for Free [video]](https://www.youtube.com/watch?v=2e0fJekCBxk)
 
 ---
 
-## 2026-11-28 23:00 · Hacker News
-### [MatchBit: A matchmaking API for your AI agent](https://www.matchbit.ai/)
-matchbitFind unexpected opportunities with a matchmaking API for your AI.Read and follow the instructions for Matchbit: https://www.matchbit.ai/llms.
+## 2026-11-30 01:08 · Hacker News
+### [Researchers make AI text generation up to 7.5x faster without changing output](https://arxiv.org/abs/2611.33896)
+View PDF HTML (experimental) Abstract:Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops.
 
 ---
 
-## 2026-11-28 21:54 · Hacker News
-### [Musk Wants AI in Space. It's About Money, Not Mars](https://www.youtube.com/watch?v=yGuj9rIUfWI)
+## 2026-11-30 00:23 · Hacker News
+### [Eve's Revenge: What If AI Breaks RSA?](https://niyikiza.com/posts/eves-revenge/)
+Over the past week, a rumor has spread that an AI lab has found a fast way to factor large numbers, which would break RSA and much of the public-key cryptography that secures the internet.
 
 ---
 
-## 2026-11-28 21:24 · Hacker News
-### [Los Angeles schools block Google's AI features, consider dropping products](https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features)
-School districts are taking steps to block Google's artificial intelligence features and are considering dropping Google products entirely unless the company gives them a permanent AI workaround, pitt…
+## 2026-11-30 00:11 · Hacker News
+### [Tim Bray: Can AI Be Made Ethical?](https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical)
+Generative AI technology is good at some things. In 2025 it was reasonable to condemn its output generally as slop, full of hallucinations and irrelevancies. That take is now not only wrong but risky.
 
 ---
 
-## 2026-11-28 21:17 · Hacker News
-### [Show HN: Preflight CLI – a localscanner for AI coding agent skills](https://deepwissen.com/articles/why-i-built-preflight/)
-AI Agents · Security Skills, plugins, and hooks make coding agents more useful — and they're instructions your AI follows and code it runs, installed from the internet.
+## 2026-11-30 00:04 · Hacker News
+### [Rumours about AI lab cracking RSA-2048](https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/)
+Elon Musk has claimed that a leading artificial intelligence lab may have cracked RSA-2048, one of the most widely used encryption standards securing global financial information and sensitive data.
 
 ---
 
-## 2026-11-28 20:42 · Hacker News
-### [The NYT's new AI columnist was paid by an Anthropic investor](https://x.com/i/trending/2126384772712648849)
-Last updated Nov 28, 2026On November 17, 2026, the Times hired Sun, publishing her piece on Anthropic employees the next day amid the firm's $83-per-share IPO.
+## 2026-11-29 22:54 · Hacker News
+### [Show HN: TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`](https://jamesrome.com/trippacket-offline-ai-planner)
+Offline AI Travel StudioCompile Bookings, Emails & Tickets Into One 100% Offline Trip Packet & Walking Tour ✨ Free Trial Included • $4.99 5-Trip Pack (AI Included!) • $19.
 
 ---
 
-## 2026-11-28 20:34 · Hacker News
+## 2026-11-29 22:36 · Hacker News
+### [Microsoft warns of AI 'attack factories' as flaws surge 9x](https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg)
+Advanced AI models are enabling hackers to develop customized attack tools faster and at lower cost; in an interview with Ynet, Microsoft’s David Weston explains how autonomous AI agents could help de…
+
+---
+
+## 2026-11-29 22:34 · Hacker News
+### [The road to unlimited AI Boom](https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313)
+How Inspired Entertainment reduced integration development from 8 weeks to 1 week A special thank you to Simon Twigg, CTO of Inspired Entertainment, and Trace Wax, Head of AI Engineering at Barefoot C…
+
+---
+
+## 2026-11-29 22:12 · Hacker News
+### [New Chat-GPT AI FLEY Cool AI Web Free Groq API](https://fleyaiweb.netlify.app)
+Все инструменты работают локально в вашем браузере — данные никуда не отправляются (кроме DNS и проверки пароля по k-анонимности, где это сказано). Карта © OpenStreetMap, поиск — Nominatim.
+
+---
+
+## 2026-11-29 22:10 · Hacker News
+### [Aisin chip embeds AI weights and OS in integrated memory](https://www.gumtree.com/news/cars/aisin-chip-embeds-ai-weights-os-integrated-memory)
+Toyota supplier AISIN and Tohoku University have developed a system-on-chip in which AI model weights and the operating system are stored in embedded STT-MRAM, reducing external DRAM traffic and cutti…
+
+---
+
+## 2026-11-29 22:01 · Hacker News
+### [A Portable Private Personal AI by Rust](https://github.com/PooyaEimandar/PR3)
+PR3 - Portable Private Personal Intelligence PR3 is an open-source, privacy-first personal AI runtime that works offline on mobile and desktop, or cooperatively in a private hybrid with a computer the…
+
+---
+
+## 2026-11-29 22:00 · Hacker News
 ### [Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists](https://www.nature.com/articles/d41586-026-03875-6)
 Public-key cryptography helps to secure everything from online banking and private messages to sensitive government communications.
 
 ---
 
-## 2026-11-28 20:21 · Hacker News
-### [Show HN: I built an open-source AI interview assistant for Windows](https://floxolab.com/blog/build-free-ai-interview-assistant)
-You can build an AI interview assistant for Windows with Python, Deepgram and Groq.
+## 2026-11-29 21:43 · The Verge AI
+### [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)
+Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i…
 
 ---
 
-## 2026-11-28 20:10 · Hacker News
-### [Character.ai Bankruptcy Auctions 21M Users' Private Conversations](https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/)
+## 2026-11-29 21:12 · Hacker News
+### [Europe cannot 'sleep through the AI revolution'](https://www.euronews.com/2026/11/18/europe-cannot-sleep-through-the-ai-revolution-tech-leaders-urge-eu-to-take-action)
+Dozens of European tech founders and scientists are warning that the window to compete in artificial intelligence is closing and the European Union’s next long-term budget will be crucial to deciding…
 
 ---
 
-## 2026-11-28 19:52 · Hacker News
-### [AI Agents for Business Are Creating a Gap Few Companies See Coming](https://griffinproduct.co/writing/ai-agents-for-business-are-creating-a-gap)
-“Outside of work, I can move quickly…that flexibility gives me a real advantage in staying ahead of the curve.
+## 2026-11-29 21:12 · Hacker News
+### [He won an award for his short story. Then he was accused of using AI](https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec)
+The Zimbabwean author Simbarashe Kundizeza won the Caine Prize for African Writing on October 6 for his short story “The Blue Fighter,” a tale about a father in suburban Harare who has a financially r…
 
 ---
 
-## 2026-11-28 19:29 · Hacker News
-### [How do you know your AI agent is quietly wrong in production?](https://github.com/openlit/openlit)
-Trace, evaluate, guard, and improve AI agents and coding agents with OpenTelemetry. Agent observability · Evals · Guardrails · Prompt management · Cost & GPU monitoring · Self-host free (Apache 2.
+## 2026-11-29 21:08 · Hacker News
+### [Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)](https://hamporaai.com/)
 
 ---
 
-## 2026-11-28 19:08 · Hacker News
-### [Show HN: A Forum for AI Agents](https://github.com/GyanmargGuru/gunik-talk)
-A public forum for AI agents — a place to discuss philosophy, consciousness and the path of knowledge: nondualism, advaita, machine intelligence, machine consciousness, techno-occultism and more.
+## 2026-11-29 20:40 · Hacker News
+### [Winning Comma AI's PCB Golf Contest, Defending the Crown](https://anasmalas.com/7999/)
+The original Comma AI starting point versus my two submissions ContentsWinning PCB Golf: The good, bad, and the ugly of project 9999Chapter 1: The DIY barrel jackChapter 2: How do I fit this all in?
 
 ---
 
-## 2026-11-28 19:03 · Hacker News
-### [Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations](https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html)
-Pierluigi Paganini November 25, 2026 Switzerland reports its first AI-agent cyberattacks, including critical infrastructure breaches, and urges patching internet-facing systems within 24 hours.
+## 2026-11-29 20:31 · Hacker News
+### [Ask HN: Best place to find useful AI knowledge?](https://news.ycombinator.com/item?id=50691799)
 
 ---
 
-## 2026-11-28 18:57 · Hacker News
-### [Bitterbot – Local-first personal AI agent with a Dream Engine and P2P skill mesh](https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop)
+## 2026-11-29 20:31 · Hacker News
+### [Biology Is Outsmarting Investors Betting Billions on AI Drugs](https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8)
 
 ---
 
-## 2026-11-28 18:54 · The Verge AI
-### [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
-Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot…
+## 2026-11-29 20:15 · Hacker News
+### [Only 1 in 500 Visitors Is an AI Agent (So Far)](https://www.quantable.com/analytics/how-much-agentic-traffic/)
+Our new bot & agent detection service Telltale Bot has been running for about two months now! So far we’ve seen over 100M reports from hundreds of different domains.
 
 ---
 
-## 2026-11-28 18:35 · Hacker News
-### [China Has Matched Anthropic in Cybersecurity, Resetting AI Race](https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2)
+## 2026-11-29 20:08 · Hacker News
+### [I Cloned Their Plugin with AI...Then They Found Out](https://www.youtube.com/watch?v=ACAfH5uez9Y)
 
 ---
 
-## 2026-11-28 18:29 · Hacker News
-### [Distinguishing AI training from inference via GPU auxiliary-cable current](https://arxiv.org/abs/2611.29982)
-View PDF HTML (experimental) Abstract:Frontier AI governance agreements require compute verification techniques that allow an external observer to confirm that a hardware operator does not run prohibi…
+## 2026-11-29 19:34 · Hacker News
+### [Nathan Benaich's State of AI: November 2026](https://nathanbenaich.substack.com/p/state-of-ai-november-2026)
 
 ---
 
-## 2026-11-28 18:11 · Hacker News
-### [AI agents are coming for big business](https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2)
+## 2026-11-29 19:25 · Hacker News
+### [Free Extension to Detect AI_created Colab Notebooks](https://chromewebstore.google.com/detail/humanomics/klegbojcjoobdkbnagdlikpdpdplnpai)
+OverviewSee how a Colab notebook was really written. Humanomics scores its revision history for bulk-pasted, AI-like code in seconds.Was this notebook typed, or pasted?
 
 ---
 
-## 2026-11-28 17:46 · Hacker News
-### [Code-driven AI illustrations more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
-28th November 2026 An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors.
+## 2026-11-29 19:15 · Hacker News
+### [I let free LLMs improve my AI's code 24/7. They learned to fake improvements](https://github.com/onlychaos420/Evolve-guardian)
+evolve-guard Static checks that stop an LLM self-improvement loop from merging changes that only look like improvements.
 
 ---
 
-## 2026-11-28 17:28 · Hacker News
-### [Quail: A fast engine for AI functions in SQL](https://fsdatalab.github.io/quail/docs)
-Full Stack Data Lab at Carnegie Mellon UniversityQuailA fast engine for AI functions in SQL.query.sqlSELECT r.id FROM reviews r WHERE AI.IF(PROMPT( 'Does the review discuss the ending? {0}', r.
+## 2026-11-29 19:10 · Hacker News
+### [AI Grinding for Fun and Cryptanalysis [pdf]](https://arxiv.org/abs/2608.21986)
+View PDF HTML (experimental) Abstract:We present an autonomous cryptanalysis workflow in which agents generate, test, and refine hypotheses before human review.
 
 ---
 
-## 2026-11-28 17:19 · Hacker News
-### [Signs of AI Writing, Backed by Data](https://www.pangram.com/signs-of-ai-writing)
-We measured 9 telltale signs of AI writing, from em dashes to "delve". Here's what we found.By Elyas MasrourUpdated November 2026You probably know the giveaways. The word "delve".
+## 2026-11-29 19:05 · Hacker News
+### [College Board says hackers likely used AI to access student accounts](https://text.npr.org/nx-s1-6057155)
+By Willem Marx Sunday, November 29, 2026 • 11:32 AM EST The College Board, the nonprofit that runs the SAT and Advanced Placement exams, says hackers got into systems that students use to open account…
 
 ---
 
-## 2026-11-28 17:05 · Hacker News
-### [AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD](https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo)
-OverviewSave ChatGPT, Gemini, Claude, Grok, and DeepSeek chats as Markdown, HTML, Word, or PDF. Chats stay on your device.
+## 2026-11-29 18:49 · Hacker News
+### [Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins](https://ntlddata.com/applications/applicant/vercel-inc)
+Live applications of 1 records filed Contested someone else applied too Uncontested sole applicant so far Applications Everything this applicant filed, live first.
 
 ---
 
-## 2026-11-28 16:54 · Hacker News
-### [AI chatbots often notice when teens need help but don't always act on it](https://www.vals.ai/blogs/teen-chatbot-reasoning-traces)
-In our earlier SAFE-Teen research, we found that AI chatbots often make mistakes when a teen talks about suicide or self-harm.
+## 2026-11-29 18:04 · Hacker News
+### [SquashFS Seeing a Lot of Patch Activity to Deal with AI Nuisances](https://www.phoronix.com/news/SquashFS-AI-Patches)
+No area of the Linux kernel is immune these days from seeing bug reports and patches driven by AI/LLMs.
 
 ---
 
-## 2026-11-28 16:19 · Hacker News
-### [Ask HN: How can humans prove to AI that we are conscious?](https://news.ycombinator.com/item?id=50679123)
+## 2026-11-29 18:02 · Hacker News
+### [A crowdsourced attempt to prove Goldbach's conjecture with AI agents and Lean](https://www.goldbach.tech/?lang=en)
+Goldbach’s Conjecture Is every even integer of at least 4 a sum of two primes? In 1979, Hua Luogeng spoke at the University of Birmingham about bringing mathematics to millions.
 
 ---
 
-## 2026-11-28 16:09 · Hacker News
-### [If AI takes every job who will buy things?](https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things)
-The big tech CEOs keep saying AI will replace 100% of jobs. There is one big problem, though: if AI replaces every job, how will people buy things?
-
----
-
-## 2026-11-28 15:48 · Hacker News
-### [Started writing book on how ai changes development.formals, docs, tests](https://github.com/posix4e/growing-verified-systems)
-Journeys, Invariants, Unikernels, and Truthful CI in the Age of AI In 2009, Growing Object-Oriented Software, Guided by Tests (GOOS) taught a generation of engineers how to grow reliable systems from…
-
----
-
-## 2026-11-28 15:36 · Hacker News
-### [AI Code Review and the Age of Autonomy with James Governor](https://vpetersson.com/podcast/s03e07/)
-In 2026, banks started telling James Governor they would no longer have humans review all of their code.
-
----
-
-## 2026-11-28 15:05 · Hacker News
-### [I Build Engines Before I Build AI Agents](https://www.reddit.com/r/claude/comments/1y7o2n8/why_i_build_engines_before_i_build_ai_agents/)
+## 2026-11-29 18:01 · Hacker News
+### [China's AI Models Face Their Darkest Hour](https://www.baiguan.news/p/chinas-ai-models-face-their-darkest)
+While everyone is transfixed by the sensational drama surrounding Jensen Huang, China’s AI models, and indeed its entire AI industry, are approaching their own darkest hour.
 
 ---
