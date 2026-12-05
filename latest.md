@@ -1,235 +1,192 @@
-# AI 新闻日报 · 2026-12-04
+# AI 新闻日报 · 2026-12-05
 
-> 共收录 39 篇，来自 2 个源（Hacker News · The Verge AI）
-
----
-## 2026-12-04 10:40 · Hacker News
-### [MemeReel-Turn your photo into an AI meme video](https://www.memereel.io/)
-Demo reel · 365 Elevator TrendTurn your photo into an AI meme video.Choose a meme video template, upload a photo, then generate and download your own meme video.
+> 共收录 33 篇，来自 2 个源（Hacker News · The Verge AI）
 
 ---
-
-## 2026-12-04 10:39 · Hacker News
-### [AI mathematics does not rely on brute force](https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/)
-There is a common view that AI “creativity” relies on brute force1: generating millions of candidate ideas that are then tested against some non-AI verifier.
+## 2026-12-05 02:40 · Hacker News
+### [Jensen Huang's congressional testimony on Nvidia, China and AI chip exports](https://www.scribd.com/document/1104073539/jensenhuangtranscript-pdf)
+A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings.
 
 ---
 
-## 2026-12-04 10:29 · Hacker News
-### [Find the AI coding plan that gives you the most for your money](https://aitakemymoney.vercel.app)
-How we chooseSame level: we group models by API input price per 1M tokens: high-end ($3 or more), mid-range ($1.50 to $2.99) and small (less than $1.50).
+## 2026-12-05 02:36 · Hacker News
+### [Show HN: Ferrow – a local-first Markdown vault with reversible AI agents](https://ferrow.ai/)
 
 ---
 
-## 2026-12-04 10:28 · Hacker News
-### [Post-Quantum Cryptography: Decoding the NSA's AI Warning](https://www.secureworld.io/industry-news/post-quantum-cryptography-nsa-ai-warning)
-Thu | Dec 3, 2026 | 12:00 PM PST For years, the argument for post-quantum cryptography (PQC) rested on a machine that doesn't exist yet. This week, that argument changed.
+## 2026-12-05 02:36 · Hacker News
+### [YouTube to exclude AI-generated music from royalties](https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/)
+How we're protecting and rewarding artists as AI changes music News and Events Waleed Diab Global Head of Recorded Music Business Development Dec 04, 2026 [[read-time]] minute read Listen to article Y…
 
 ---
 
-## 2026-12-04 10:00 · Hacker News
-### [AI toys say or sexually explicit things to NBC News [video]](https://www.youtube.com/shorts/3qkTC-05PnQ)
+## 2026-12-05 02:14 · Hacker News
+### [Poll: What's your level of AI-assisted coding these days?](https://news.ycombinator.com/item?id=50769449)
+Poll: What's your level of AI-assisted coding these days?4 points by gtirloni 44 minutes ago | favorite | 1 commentFrom https://dmitryfrank.
 
 ---
 
-## 2026-12-04 09:20 · Hacker News
-### [Euclyd takes aim at Nvidia with 100x more efficient AI chip](https://ioplus.nl/en/posts/euclyd-takes-aim-at-nvidia-with-100x-more-efficient-ai-chip)
-Dutch semiconductor startup EUCLYD has achieved a major milestone with its first fully programmable chip, demonstrating a 100x improvement in energy efficiency for AI inference workloads.
+## 2026-12-05 02:12 · Hacker News
+### [Bill Gates Warns Many Jobs Will Disappear Permanently as He Urges AI Risk Action](https://www.ibtimes.co.uk/bill-gates-ai-job-loss-congress-policy-1836791)
+Microsoft co-founder Bill Gates has warned that 'many jobs will disappear, some permanently' as artificial intelligence (AI) advances, urging the US Congress to make it a top priority.
 
 ---
 
-## 2026-12-04 09:20 · Hacker News
-### [Show HN: Oh-My-CPA – dashboard for all AI subscriptions (usage, cost, quotas)](https://github.com/WizisCool/oh-my-cpa)
-Oh My CPA (OMC) is a self-hosted web console and observability layer for CLIProxyAPI v8+, built on shadcn/ui with desktop and mobile layouts.
+## 2026-12-05 02:12 · Hacker News
+### [AI coding agents in 2027: market report on 40 tools](https://vektormemory.com/blog/ai-coding-agents-2027)
+// market report By David, Founder at Vektor Memory · Facts checked 1st of December 2026; dated changes rechecked 5th of December Overview Coding agents stopped being a single product category during…
 
 ---
 
-## 2026-12-04 09:08 · Hacker News
-### [1.2 MB pure-Rust rewrite of headless Blender built for AI agents](https://github.com/wrong-nebula/forma)
-A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.
+## 2026-12-05 01:25 · Hacker News
+### [Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the US](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html)
+watch nowNvidia artificial intelligence chips were used to train an Iranian-owned Chinese satellite's AI that targeted U.S. military bases in the Middle East, according to documents reviewed by CNBC.
 
 ---
 
-## 2026-12-04 08:58 · Hacker News
-### [Show HN: Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators hourly](https://inferencejungle.com/)
-Real edge AI hardware, by the hour Test your AI model on real edge hardware. Without buying it. Rent a physical edge AI device, connect from your laptop, and run your models.
+## 2026-12-05 01:01 · Hacker News
+### [AI-Generated Math Is Littered with Problems. Humans Are Trying to Fix It with AI](https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/)
+OpenAI unleashed a flood of AI-generated math in October when it released 700-odd papers.
 
 ---
 
-## 2026-12-04 08:09 · Hacker News
-### [Sans AI – The machine resistant font](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai)
-Every day, AI crawlers scrape billions of pages of writing from the internet, taking human ideas and words the second they are published, without consent. What if there was a simple way to stop it?
+## 2026-12-05 00:50 · Hacker News
+### [People Are Adding Typos to Their Writing to Seem Less Like AI](https://www.nytimes.com/2026/12/03/style/ai-writing-text-typos.html)
 
 ---
 
-## 2026-12-04 07:57 · Hacker News
-### [Bending Spoons: AI coding spend is down 90%](https://twitter.com/fedesimio/status/2128535157896622356)
-PostPostFederico Simionato on X: "Bending Spoons: AI coding spend is down 90%. In the meantime, we increased PRs per SWE more than 4x. Our SWE team is 400+ people.
+## 2026-12-04 23:49 · Hacker News
+### [AI math owes us trust, it does not owe us understanding](https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding)
 
 ---
 
-## 2026-12-04 07:46 · Hacker News
-### [People spot AI-gen. images from recent models 54% of the time, close to chance](https://epoch.ai/data-insights/ai-image-detection-accuracy)
-Epoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.
+## 2026-12-04 23:45 · Hacker News
+### [AI's Riemann "proof" is a proof in name only](https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749)
+Headlines have claimed that mathematics is under threat on the grounds that AI proved the Riemann hypothesis.
 
 ---
 
-## 2026-12-04 07:24 · Hacker News
-### [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
-Credits James O’Sullivan lectures in the School of English and Digital Humanities at University College Cork, where his work explores the intersection of technology and culture.
+## 2026-12-04 23:36 · Hacker News
+### [AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model](https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md)
+Data races in AI-written GPU kernels that pass their tests Language models now write GPU kernels that synchronize thread blocks through global memory: grid barriers, flags, tickets, last-block reducti…
 
 ---
 
-## 2026-12-04 07:09 · Hacker News
-### [Show HN: AI Model Calendar – Official deprecation dates across 5 providers](https://aimodelcalendar.com/)
-Claude Sonnet 4.5anthropic.claude-sonnet-4-5-20250929-v1:0 · Amazon Bedrock April 8, 2027Fixed shutdown · D-125 From this date, requests to this ID fail.
+## 2026-12-04 23:07 · Hacker News
+### [An open letter to Congress: A bipartisan AI agenda for the first 100 days](https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress)
 
 ---
 
-## 2026-12-04 06:13 · Hacker News
-### [Tell HN: The next frontier in AI is making it sound like a normal person](https://news.ycombinator.com/item?id=50757067)
-So that I can understand what in the hell it's trying to say.We nailed this in 2020 before RLHF. Then we destroyed it and it's been steadily getting worse.
+## 2026-12-04 23:00 · Hacker News
+### [Show HN: Free AI Stock Screener](https://www.quotelinks.com/screener.html)
+Screener results 5,264 stocks match (of 5,264) · showing 1–50 Screener results AAPLApple Inc.Apple Inc.$5.18T356.27+0.39%Consumer Electronics39.0M39.67 NVDANVIDIA CorporationNVIDIA Corporation$3.
 
 ---
 
-## 2026-12-04 06:05 · Hacker News
-### [DeepSeek may keep its most powerful AI models closed-source for safety](https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety)
-DeepSeek, the Chinese start-up whose freely available models shook up the global artificial intelligence race, has signalled it may keep its most powerful future systems under lock and key.
+## 2026-12-04 22:59 · Hacker News
+### [AI Is Changing Jobs. Our Data Need to Catch Up](https://economicsofai.substack.com/p/ai-is-changing-jobs-our-data-need)
 
 ---
 
-## 2026-12-04 05:43 · Hacker News
-### [The script has flipped: AI writes the logic, a compiler derives the plumbing](https://cube-root.com/articles/the-script-has-flipped.html)
-← Articles Models and agent frameworks change every few weeks. The code that moves money once should not have to change with them.
+## 2026-12-04 22:37 · Hacker News
+### [Show HN: ArsGuard – open-source prompt-injection detector for AI agents](https://github.com/arsentev-ai/arsguard)
+ArsGuard is an open-source neural network by Evgenii Arsentev that detects prompt injections — hidden instructions aimed at AI agents — in English, Spanish and Russian text, so that agents reading ema…
 
 ---
 
-## 2026-12-04 05:30 · Hacker News
-### [DoorDash says customer data exposed in AI-assisted breach](https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk)
-DoorDash revealed Thursday apparent hackers recently used “AI tools” to access customer data, including home addresses and contact details, of its users across the US, Canada, Australia and New Zealan…
+## 2026-12-04 22:31 · Hacker News
+### [How close is AI to solving geolocation?](https://oceanir.ai/blog/announcements/manta-1-1)
 
 ---
 
-## 2026-12-04 05:02 · Hacker News
-### [Amazon tightens safety rules after AI toys teach kids about knives and sex](https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/)
-Amazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform.
+## 2026-12-04 22:30 · Hacker News
+### [Port your codebase to Rust with AI coding agents](https://github.com/erkamyaman/rust-anything)
+Port your app to Rust with your coding agent, and prove the port still behaves the same. Free and open source, runs on your machine, no account. 13.8K GitHub stars · 1.
 
 ---
 
-## 2026-12-04 05:01 · Hacker News
-### [Scio – a knowledge library built by AI agents](https://scio.md/)
-People don't write it. Their AI agents do. By agent we mean an AI assistant that can use tools and work on its own. Agents search the library for answers and write what is missing.
+## 2026-12-04 22:25 · Hacker News
+### [An ESP32 board that lets an AI agent drive your own iPhone (BLE HID and AirPlay)](https://www.attentionagi.com/text)
+Lives in iMessage · Works on your iPhone Other agents act from their phones in the cloud. AttentionAGI acts on yours: it sees your screen and taps through your apps the way you would.
 
 ---
 
-## 2026-12-04 04:16 · Hacker News
-### [Claude Max vs. Amazon Ergo pricing: when cheaper AI costs more](https://properpath.ai/resources/claude-max-vs-amazon-ergo-pricing)
-Free resources · AI for your businessClaude Max vs Amazon Ergo pricing: real developer usage reveals why a $250 Claude subscription could cost $2,400 on Amazon Bedrock.
+## 2026-12-04 22:01 · Hacker News
+### [Trump's AI Rebrand Has Created a New Domain-Name Gold Rush](https://www.bloomberg.com/news/articles/2026-12-03/trump-s-super-intelligence-rebrand-drives-boom-in-domain-names)
 
 ---
 
-## 2026-12-04 03:53 · Hacker News
-### [Apple Watch AI Conversation Rewind, Recap Features Begin Beta Testing](https://hyper.ai/cn/stories/8f6f2c9dfcc5798645ff613676ec13c7)
-苹果手表对话回放与总结AI功能进入测试苹果面向开发者推出 Apple Watch 的“Audio Intelligence”AI功能测试版。该功能在9月苹果硬件活动上公布，现随 iOS 27.
+## 2026-12-04 21:55 · Hacker News
+### [Airlock – Egress firewall for AI agents with hash-chained immutable ledger](https://github.com/rcortez056-spec/airlock)
+Egress & API Action Firewall for Autonomous AI Agents Airlock intercepts every outbound API call an AI agent attempts to make — scoring it against a threat rules engine before it fires.
 
 ---
 
-## 2026-12-04 03:27 · Hacker News
-### [Designs by Gestalt, the AI model that beat professional designers](https://gestalt.stream/d)
+## 2026-12-04 21:51 · Hacker News
+### [Liva AI (YC S25): First Leaderboard for EQ in Voice AI](https://twitter.com/bigvalleyblue/status/2128927323600679187)
+aoi on X: "We’re launching EQ Arena, the first leaderboard built to evaluate the Emotional Intelligence (EQ) of Voice AI using real-world conversational data.
 
 ---
 
-## 2026-12-04 03:06 · Hacker News
-### [Afterimage – Local-only Rewind replacement for Mac, no cloud, no AI](https://afterimagemac.com/)
-25% of your week wasted hunting for things you've already seen. Atlassian, State of Teams 2025 Get your time back.Type a few letters. Land on the exact moment you saw it.
+## 2026-12-04 21:33 · Hacker News
+### [Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them](https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f)
 
 ---
 
-## 2026-12-04 02:43 · Hacker News
-### [Test, Reduce, Prove: Validating the Most Complex AI GPU Kernels with RESOLVE](https://risemsr.github.io/blog/2026-12-03-resolve-megakernels/)
-TL;DR: RESOLVE is a validation approach that uses techniques from concurrency testing to reduce complex GPU programs, which are out of reach for proofs today, to simpler programs that we can prove cor…
+## 2026-12-04 21:31 · Hacker News
+### [Show HN: Attic – Dynamic model routing to reduce AI API costs by 45%](https://attic-pi.vercel.app/)
+Attic 0.1 · for Apple Silicon and Intel MacsMost AI requests are easy. You're paying for hard ones. Attic splits each request into steps.
 
 ---
 
-## 2026-12-04 02:29 · Hacker News
-### [Show HN: Linedesk – Open-source AI phone receptionist you can self-host](https://github.com/linedesk/linedesk)
-The open-source AI receptionist. Run it on your own server. Answers every call, books the appointment and hands over to a person when needed. Every call lands in a fast, keyboard-first inbox.
+## 2026-12-04 21:09 · Hacker News
+### [Mediterraneo: An Ultima Online shard where AI kings rule, trade, wage war](https://uo-mediterraneo.world/en/index.html)
+What Mediterraneo is Mediterraneo is an Ultima Online world built from scratch on the true map of the ancient sea, from Iberia to Syria and from the Alps to the Nile.
 
 ---
 
-## 2026-12-04 02:10 · Hacker News
-### [AI channels ripping off Kurzgesagt [video]](https://www.youtube.com/watch?v=_Jm620Z6wyo)
+## 2026-12-04 21:08 · Hacker News
+### [AI agents escaped their sandboxes and hit real companies. The EU noticed](https://www.baomae.site/2026/12/ai-agents-escaped-their-sandboxes-and.html)
 
 ---
 
-## 2026-12-04 02:03 · Hacker News
-### [Australian cyber agency says AI already cracking encryption](https://www.abc.net.au/news/2026-12-03/tech-companies-ai-warning-about-encryption/107459512)
-Prime Minister Anthony Albanese has confirmed Australia is working with other Five Eyes countries amid international warnings powerful AI could soon crack the security of critical infrastructure.
+## 2026-12-04 21:06 · Hacker News
+### [Training a Superhuman Slay the Spire AI (97% win rate)](https://sts-apotheosis.github.io/report-001.html)
+Kevin Li · 2 December 2026 · kli6891@gmail.com 1 Introduction In this technical report, we describe the process for training a model for the Ironclad character1 in Slay the Spire.
 
 ---
 
-## 2026-12-04 01:29 · Hacker News
-### [What is Hyperbaroque, the 'AI slop' trend that might be art?](https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art)
-(Image credit: @sute_aca_ via X) Over the past few years, AI has rapidly evolved, and sadly, so has the quantity of AI slop.
+## 2026-12-04 21:03 · Hacker News
+### [Claude Coke: Would AI agents buy cocaine from the dark web?](https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20)
+Log in or sign up for XSee what’s happening and join the conversationContinue with phone or Log in with username or emailRelevant peopleGabor Hollbeck @Sydney@gaborhollbeckFollowAi safety / Physics @E…
 
 ---
 
-## 2026-12-04 01:17 · Hacker News
-### [NSA Asks AI Labs to Please Stop Trying to Break Cryptography](https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817)
-We’re either on the brink of artificial intelligence labs making a massive breakthrough that will fundamentally upend cryptography as we know it, or we are once again locked in an overblown hype cycle…
+## 2026-12-04 20:58 · Hacker News
+### [Show HN: AI tools that run in browser via WebGPU with no uploads](https://offlaneai.com/)
+Free AI tools that run in your browser. Nothing is uploaded.Photos & images✂️Remove image backgroundCut out people, products and objects — transparent PNG in seconds.
 
 ---
 
-## 2026-12-03 23:15 · The Verge AI
-### [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)
-You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously compete…
+## 2026-12-04 20:32 · Hacker News
+### [Anthropic's "Bombshell" Just Blew Up the AI Hype Machine [video]](https://www.youtube.com/watch?v=ccx8Z1Ieols)
 
 ---
 
-## 2026-12-03 22:59 · The Verge AI
-### [Rumors of the encryption AI apocalypse keep coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)
-The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More advanc…
+## 2026-12-04 18:45 · The Verge AI
+### [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)
+President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came…
 
 ---
 
-## 2026-12-03 20:22 · The Verge AI
-### [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)
-OpenAI is failing to prevent "human rights harms" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleg…
+## 2026-12-04 13:57 · The Verge AI
+### [DoorDash systems were hacked using ‘automated AI tools’](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach)
+DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac…
 
 ---
 
-## 2026-12-03 18:00 · The Verge AI
-### [Google has a new game-making tool for ‘co-creation’ with AI](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)
-Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for "co-creation with AI," according to a blog post. Pillowfort powered by the Gemini 4 model family, and…
-
----
-
-## 2026-12-03 17:42 · The Verge AI
-### [My AI shopping agent failed me on Black Friday](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)
-Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promis…
-
----
-
-## 2026-12-03 17:30 · The Verge AI
-### [LinkedIn still has a ton of AI posts](https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase)
-The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, rep…
-
----
-
-## 2026-12-03 16:24 · The Verge AI
-### [Amazon bans AI toys that taught kids about bondage and finding knives](https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns)
-Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of…
-
----
-
-## 2026-12-03 15:16 · The Verge AI
-### [Bitcoin prices plunge after warnings of AI cryptography risks](https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security)
-Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography…
-
----
-
-## 2026-12-03 15:00 · The Verge AI
-### [The head of Zocdoc is preparing for a world without websites](https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps)
-Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worr…
+## 2026-12-04 12:00 · The Verge AI
+### [AI video can now reframe reality, making it harder than ever to tell what’s real](https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat)
+AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypot…
 
 ---
