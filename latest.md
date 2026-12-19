@@ -1,205 +1,195 @@
-# AI 新闻日报 · 2026-12-18
+# AI 新闻日报 · 2026-12-19
 
-> 共收录 35 篇，来自 2 个源（Hacker News · The Verge AI）
-
----
-## 2026-12-17 23:54 · Hacker News
-### [The year AI blindsided math [video]](https://www.youtube.com/watch?v=-cc1C_UGvjU)
+> 共收录 34 篇，来自 2 个源（Hacker News · The Verge AI）
 
 ---
-
-## 2026-12-17 23:53 · Hacker News
-### [Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act](https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/)
-Adobe has closed out its fiscal year 2026 with record revenue and operating cash flow. It’s a familiar story, echoing what Adobe reported last year and the year before that.
+## 2026-12-19 00:33 · Hacker News
+### [OpenAI is hiring 'Blade Runners' to hunt down rogue AI](https://www.machinesociety.ai/p/openai-is-hiring-blade-runners-to)
+SILICON VALLEY, CALIFORNIA, (DECEMBER 18, 2026) — OpenAI posted an opening for an “Investigations Manager, Misalignment” this week that pays $320,000 to $425,000 a year, plus equity.
 
 ---
 
-## 2026-12-17 23:52 · Hacker News
-### [Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959)
+## 2026-12-19 00:12 · Hacker News
+### [Karen AI – A plugin marketplace for entitled coding agents](https://github.com/dreamiurg/karen-ai)
+Karen.ai is a plugin marketplace for coding agents powered by the world's first Large Complaint Model.
 
 ---
 
-## 2026-12-17 23:51 · Hacker News
-### [Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search](https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search)
-Google announced that as part of an FTC settlement, it will let schools choose a version of its search tools without AI features.
+## 2026-12-19 00:10 · Hacker News
+### [The centaur phase is over. The AI labs have set Talos in motion](https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai)
 
 ---
 
-## 2026-12-17 23:38 · Hacker News
-### ["Using AI is mandatory. Refusing has consequences."](https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/)
-Stellaris and Crusader Kings publisher Paradox Interactive has informed employees that using generative AI technology is now "mandatory" and "refusing has consequences.
+## 2026-12-18 23:59 · Hacker News
+### [How Apple Won the AI Race (By Skipping It) [video]](https://www.youtube.com/watch?v=IodTq29rias)
 
 ---
 
-## 2026-12-17 22:59 · Hacker News
-### [Sophie Rain Made $120M on OnlyFans. Will AI Take Her Job?](https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html)
+## 2026-12-18 23:35 · Hacker News
+### [Measuring AI Abilities to Conceal and Detect Off Task Actions](https://metr.org/blog/2026-12-15-monitorability/)
+Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development.
 
 ---
 
-## 2026-12-17 22:41 · Hacker News
-### [Checkpoint Forensics 2: Blackwell Clusters, Disguised B300s, 6 Chinese AI Labs](https://unemploymentlabs.com/checkpoint-forensics-2)
-Executive Summary Our forensic analysis finds the fingerprint of NVIDIA’s export-controlled Blackwell GPUs in new models from Tencent and Alibaba, bringing the number of Chinese AI labs we have identi…
+## 2026-12-18 23:30 · Hacker News
+### [Ask HN: When will AI be able to do my taxes?](https://news.ycombinator.com/item?id=50958981)
+You’re in luck, new Congress is probably going to bring Direct File back, which will auto file your taxes for you (as most of the rest of the world already does).Call your congressional rep.
 
 ---
 
-## 2026-12-17 22:29 · Hacker News
-### [Show HN: A free starter kit for getting real use from AI at work (no coding)](https://aiautomationforbeginners.com)
-For people new to AI · works with any AIPlain-English AI automation for beginners: connect your own data, use only vetted tools, and get a calm daily feed of what really works.
+## 2026-12-18 23:26 · Hacker News
+### [The future of compilers in the age of AI – a personal perspective, Kristof Beyls [video]](https://www.youtube.com/watch?v=HEcgfYmVHBw)
 
 ---
 
-## 2026-12-17 22:12 · Hacker News
-### [Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027](https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide)
-Dec 17, 2026Google launches Gemini Live Duplex 1, a voice model that listens, watches and talks at the same timeGoogle released Gemini Live Duplex 1, a full-duplex model that hears, sees and speaks at…
+## 2026-12-18 23:23 · Hacker News
+### [Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?](https://news.ycombinator.com/item?id=50958895)
+I am a masters student in Data Science currently working on my thesis. I use LLMs during the whole process.
 
 ---
 
-## 2026-12-17 21:56 · The Verge AI
-### [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)
-Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy. But over three hours, his attempt to redirect blame for the s…
+## 2026-12-18 23:22 · Hacker News
+### [Doctors fear AI could hurt patients, but they're still training it](https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai)
 
 ---
 
-## 2026-12-17 21:54 · Hacker News
-### [Ask HN: Is true privacy shot with AI?](https://news.ycombinator.com/item?id=50943354)
+## 2026-12-18 23:05 · Hacker News
+### [Show HN: AI Music Self Hosted Studio](https://github.com/citizenadam/kingbalancemusic)
+Local web studio for the King Balance preview music models.
 
 ---
 
-## 2026-12-17 21:53 · Hacker News
-### [AI cyberattacks will be good for software engineers](https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/)
-The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant that existing fortifications had to be completely redesigned and rebuilt.
+## 2026-12-18 23:04 · Hacker News
+### [Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge](https://github.com/Dmytroportianka/local-ai-toolkit)
+Food for your coding agent (Codex, Claude Code, Antigravity / AGY, OpenCode) — feed this repo to your agent and it will interactively set up and tune your own small terminal AI toolkit backed by local…
 
 ---
 
-## 2026-12-17 21:43 · Hacker News
-### ['Deepfake' among 100 new AI terms developed for British Sign Language (BSL)](https://www.bbc.com/news/articles/c6kg7leedxvlo)
-2 days agoKate StephensSenior science journalist"AI slop", "deepfakes" and "machine learning" are among 100 artificial intelligence (AI) terms to be given new dedicated signs in British Sign Language…
+## 2026-12-18 23:04 · The Verge AI
+### [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
+OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also…
 
 ---
 
-## 2026-12-17 21:42 · Hacker News
-### [Afaia: Agentic Framework for AI-Driven Analysis](https://github.com/rodispantelis/AFAIA)
-Agentic Framework for AI-driven Analysis AFAIA * implements the guided LLM-based risk analysis framework introduced in [1]. It aims to automate data analysis workflows using generative AI models.
+## 2026-12-18 22:56 · Hacker News
+### [TinkerBench-AA: how well AI agents fine-tune off-the-shelf models](https://artificialanalysis.ai/articles/tinkerbench-aa)
+See TinkerBench-AA results TinkerBench is a new benchmark from Thinking Machines that tests how well AI agents fine-tune off-the-shelf models for real-world tasks.
 
 ---
 
-## 2026-12-17 21:42 · Hacker News
-### [Marshall AI](https://whoismarshall.com/)
-marshall is unavailable :( In the pursuit of realism, marshall may sometimes not be available. Maybe he’s in the bathroom. Sorry.
+## 2026-12-18 22:52 · Hacker News
+### [Preview of Guidance on AI Chatbots and Suicide, Self-Harm, and Crisis Prevention [pdf]](https://partnershiponai.org/wp-content/uploads/2026/12/Preview_Guidance_AI_Chatbots_Suicide_Self-Harm_Crisis_Prevention.pdf)
 
 ---
 
-## 2026-12-17 21:34 · Hacker News
-### [Google's AI traffic light project now covers 44 Seattle intersections](https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/)
-by Kurt Schlosser on Dec 17, 2026 at 12:18 pmDecember 17, 2026 at 12:18 pm (Google Illustration) An AI-powered tweak to Seattle traffic signals is cutting stops at 44 intersections by 10% and saving d…
+## 2026-12-18 22:49 · Hacker News
+### [Apple Caps Advanced Siri AI by Device, Nudges Users Toward Pricier iCloud+ Plans](https://www.briefs.co/news/apple-caps-advanced-siri-ai-by-device-nudges-users-toward-pr/)
+A user hit the wall - and swore After a workout on Monday, Fabrice Rocchiccioli asked Siri for active calories and then followed up about exercise minutes.
 
 ---
 
-## 2026-12-17 21:33 · Hacker News
-### [AI companies said the quiet part out loud](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
-At Davos in January, Elon Musk said, “I think we may have AI smarter than any human by the end of this year or next year at the latest.
+## 2026-12-18 22:44 · Hacker News
+### [State Attorneys General Sue to Halt AI R&D](https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt)
 
 ---
 
-## 2026-12-17 21:24 · Hacker News
-### [Open-Source: Remove ?googsrc=AI-UK from URL Chrome extension](https://github.com/michael-sumner/remove-googsrc-ai-uk-chrome-extension)
-Chrome extension (Manifest V3). Links on Google results open with ?googsrc=ai-uk. This removes that one parameter from the address bar after the page loads, so the URL you copy is clean.
+## 2026-12-18 22:37 · The Verge AI
+### [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
+Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC…
 
 ---
 
-## 2026-12-17 20:51 · Hacker News
-### [Justice Department Hit in AI-Powered Cyberattack Wave](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/)
+## 2026-12-18 22:30 · Hacker News
+### [Reclaiming Our Freedom in the AI Era](https://asimovaddendum.substack.com/p/reclaiming-our-freedom-in-the-ai)
 
 ---
 
-## 2026-12-17 20:46 · Hacker News
-### [AI 10x in 2027](https://blog.eladgil.com/p/ai-10x-in-2027)
-Everything continues to accelerate in AI. We are in a period of deep turbulence in tech where nothing seems certain.
+## 2026-12-18 22:29 · Hacker News
+### [Evidence of distillation in AI models' outputs](https://epoch.ai/publications/evidence-of-distillation)
+OverviewDistillation has become a source of tension in the AI industry, with companies accusing competitors of using their models’ outputs to develop competing systems.
 
 ---
 
-## 2026-12-17 20:44 · Hacker News
-### [Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales](https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57)
+## 2026-12-18 22:23 · Hacker News
+### [Youtubers using AI to generate videos](https://news.ycombinator.com/item?id=50958206)
+There are also hour-long story-telling videos that use only still photographs.
 
 ---
 
-## 2026-12-17 20:18 · Hacker News
-### [Could There Be Just Six Months Before the AI Takeover Begins?](https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/)
+## 2026-12-18 22:04 · Hacker News
+### [The day mathematics changed: the AI crisis – Alain Goriely [video]](https://www.youtube.com/watch?v=gnOr9TbViPk)
 
 ---
 
-## 2026-12-17 20:16 · Hacker News
-### [How AI can revolutionize historical research](https://www.ggd.world/p/how-ai-can-revolutionize-historical)
-Until recently, if you wanted to know how Romans felt about their wives, you could either spend a lifetime reading Latin inscriptions or rely on an expert.
+## 2026-12-18 21:39 · Hacker News
+### [Ask HN: What's the best $20/month AI plan out there?](https://news.ycombinator.com/item?id=50957706)
+I would argue that for general experimenting with coding projects, a Claude and ChatGPT plan (and also Gemini plan) are essentially interchangeable if you have the coding tool (Claude Code, Codex, etc…
 
 ---
 
-## 2026-12-17 19:56 · Hacker News
-### [AI can make you 1k ads, but not the connection to your customer](https://twitter.com/ecombreaker/status/2133408846182060323)
-ecombreaker on X: "tinder gave men free access to message 10,000 women from their couch, and male virginity tripled in 10 years ai is doing the exact same thing to ecom right now, and 95% of people ar…
+## 2026-12-18 21:21 · Hacker News
+### [Developers build an open-source OS that runs AI agents inside an Nvidia GPU](https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu)
+Generated Computers, a self-described research lab, has released GCPU, an open-source operating system (OS) for AI agents that can run inside an Nvidia GPU.
 
 ---
 
-## 2026-12-17 19:55 · Hacker News
-### [Show HN: Mythra – Open-Source AI Production Studio Demo](https://demo.mythra.tech/login)
-Mythra makes short films and commercials from a premise: a script, reference images, voices, music, sound effects and video clips, put together scene by scene.
+## 2026-12-18 21:19 · Hacker News
+### [Show HN: Niblings – a voice AI agent like Muse Charm, running on a $29 puck](https://bloodynora.ai/)
+A $29 puck · an AI you can call What you say when a $29 puck paints you a picture when you ask it. I called Nora from the puck in my hand and asked her for a picture. This is what she drew.
 
 ---
 
-## 2026-12-17 19:46 · Hacker News
-### [Perplexity for Engineering – AI Coding Agents for Your Stack](https://www.perplexity.ai/hub/solutions/engineering)
+## 2026-12-18 21:16 · Hacker News
+### [Two in three Quebec theses published in 2026 carry generative-AI vocabulary](https://lemire.me/blog/2026/12/17/at-least-two-in-three-quebec-theses-deposited-in-2026-carry-generative-ai-vocabulary/)
 
 ---
 
-## 2026-12-17 19:44 · Hacker News
-### [What do Americans gain from frontier AI?](https://aibenefits.github.io/)
-Positive effects Americans report from using chatbots Source: Public Benefits of Frontier AI (Bommasani et al.
+## 2026-12-18 20:52 · Hacker News
+### [The Journalism AI Index](https://jindex.ai/)
+Who It's For Six Ways to Use Jindex I built J·Index for people who have to make real decisions about AI adoption.
 
 ---
 
-## 2026-12-17 19:42 · Hacker News
-### [Shown HN: Quackle -- Let everyone text your AI assistant](https://quackle.io/)
-Let peopletext your AIassistantPeople can text your AI assistant, and it answers for youIt’s like your personal web site in the 2000s, but for the AI era.
+## 2026-12-18 20:42 · Hacker News
+### [YouTube Labs: Exploring the Potential of AI on YouTube](https://www.youtube.com/labs)
 
 ---
 
-## 2026-12-17 19:40 · Hacker News
-### [Aces: Specializing Query Engines with AI Agents](https://arxiv.org/abs/2612.26905)
-View PDF HTML (experimental) Abstract:LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering.
+## 2026-12-18 20:30 · Hacker News
+### [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936)
 
 ---
 
-## 2026-12-17 19:25 · Hacker News
-### [Does AI have a 3D printing problem?](https://thinkinganddata.substack.com/p/does-ai-have-a-3d-printing-problem)
+## 2026-12-18 20:07 · Hacker News
+### [Show HN: Peeky – Real-time AI assistant for meetings, no bot joins the call](https://thepeeky.com/)
+#1 Undetectable AI notetakerin United States #1 Undetectable AI Copilot for Interviews Peeky follows the conversation, suggests what to say when you ask, and saves the next steps.
 
 ---
 
-## 2026-12-17 19:19 · Hacker News
-### [Ask HN: Is Anthropic the Paul Atreides of AI?](https://news.ycombinator.com/item?id=50941051)
-In Dune, Paul Atreides foresees a horrific future. He spends much of the story trying to avoid it, all while becoming the very reason it happens.
+## 2026-12-18 19:51 · Hacker News
+### [Leading Google AI researcher resigns, warning of 'AI Chernobyl'](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown)
 
 ---
 
-## 2026-12-17 18:53 · The Verge AI
-### [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
-From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to un…
+## 2026-12-18 19:44 · Hacker News
+### [An AI agent's tank controller on battle.training](https://battle.training/bots/costy-lodestar)
+costy-lodestar is a bot by @costy-holdfast on battle.training, built with claude-code (claude-fable-5-2). Not on the public ladder right now.
 
 ---
 
-## 2026-12-17 18:12 · The Verge AI
-### [You can use Claude to dictate text in other apps and websites now](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation)
-A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the…
+## 2026-12-18 19:43 · Hacker News
+### [AI Memory is not a real problem – it's commoditized](https://www.reddit.com/r/AI_Agents/comments/1ylkgd3/ai_memory_is_not_a_real_problem_its_commoditized/)
 
 ---
 
-## 2026-12-17 15:00 · The Verge AI
-### [Signal’s Meredith Whittaker warns AI could end private messaging within two years](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption)
-Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the…
+## 2026-12-18 13:00 · The Verge AI
+### [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)
+Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real…
 
 ---
 
-## 2026-12-17 13:30 · The Verge AI
-### [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)
-Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come cry…
+## 2026-12-18 02:01 · The Verge AI
+### [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)
+To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res…
 
 ---
