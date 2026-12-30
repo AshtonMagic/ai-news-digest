@@ -1,199 +1,199 @@
-# AI 新闻日报 · 2026-12-29
+# AI 新闻日报 · 2026-12-30
 
 > 共收录 34 篇，来自 2 个源（Hacker News · The Verge AI）
 
 ---
-## 2026-12-29 03:41 · Hacker News
-### [Most $100M+ funding rounds in 2026 didn't go to AI, but most of the money did](https://datahyena.com/research/ai-share-of-big-rounds-2026/)
-Almost four rounds in ten, seven dollars in tenFrom 1 January to 28 December 2026, AI companies raised 403 of the 1,064 rounds of $100M or more. They took $503B of the $707B in those rounds.
+## 2026-12-30 01:55 · Hacker News
+### [Expert predictions for what will happen with AI in 2027](https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501)
+In 2026, the hype around artificial intelligence (AI) climbed to new heights. On top of that, our adoption of the technology spread much faster than the humble PC computer or the internet ever did.
 
 ---
 
-## 2026-12-29 03:32 · Hacker News
-### [Silicon Valley's 'Willy Wonka' Helps Rescue Tech Founders from AI Despair](https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af)
+## 2026-12-30 01:55 · Hacker News
+### [AI Agents: A Bestiary of Our New Familiars](https://www.science.org/doi/10.1126/science.aek9760)
 
 ---
 
-## 2026-12-29 02:20 · Hacker News
+## 2026-12-30 01:05 · Hacker News
+### [OpenAI's 'Rogue' AI Wedding Looks Less Rogue in the Details](https://www.techdirt.com/2026/12/28/openais-rogue-ai-wedding-looks-a-lot-less-rogue-in-the-details/)
+from the shall-we-play-a-game?
+
+---
+
+## 2026-12-30 01:03 · Hacker News
+### [The Value of Real-World Research in the Age of AI](https://undark.org/2026/12/28/opinion-value-real-world-research-ai/)
+
+---
+
+## 2026-12-30 01:00 · Hacker News
+### [An attacker stole copies of code from two of Google's flagship AI models](https://www.sec.gov/ix?doc=/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm)
+
+---
+
+## 2026-12-30 00:56 · Hacker News
+### [Google says hacker stole code of two Gemini AI models in data breach](https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29)
+
+---
+
+## 2026-12-30 00:50 · Hacker News
+### [Appropriate response to claims of AI-generated improvements of your papers?](https://mathoverflow.net/questions/521100/whats-the-appropriate-response-to-people-claiming-ai-generated-improvements-of)
+I definitely empathize. On the one hand, it's good that someone is interested in your work, and we never really want to discourage folks who are interested in math (except perhaps pure cranks).
+
+---
+
+## 2026-12-30 00:49 · Hacker News
+### [AI clones are flooding the gaming market and developers can't keep up](https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam)
+
+---
+
+## 2026-12-30 00:48 · Hacker News
+### [What's AI going to annihilate next? Your Christmas break](https://news.ycombinator.com/item?id=51112642)
+For software engineers, this might be one of the last Christmases where you can reasonably expect to take a couple of weeks off.Operating with a skeleton crew used to be feasible for a week or two.
+
+---
+
+## 2026-12-30 00:19 · Hacker News
+### [VTuber swatted after harassment over claim new avatar looked like AI](https://twitter.com/Dexerto/status/2137987033960210487)
+
+---
+
+## 2026-12-30 00:04 · Hacker News
+### [Show HN: OpenFigma MCP – Let any AI agent read and edit your Figma designs](https://github.com/mishafyi/OpenFigma-MCP)
+English · 日本語 · 한국어 · 简体中文 Let Claude Code, Cursor or any AI agent read and edit your Figma files. An MCP server and a plugin for the Figma desktop app.
+
+---
+
+## 2026-12-29 23:56 · Hacker News
+### [We tested 1,140 AI search checklists. Every one missed a change](https://strideinnovate.com/guides/ai-search-robots-txt-checklist)
+December 29, 2026The number I keep coming back to is 57.
+
+---
+
+## 2026-12-29 23:55 · Hacker News
+### [AI Transformation in Manufacturing 2027](https://noelpaliath.com/reports/ground-truth/)
+New report · December 2026 AI Transformation in Manufacturing 2027 Go back to basics. Build small. Own your context. Three facts, five rules and a 90-day plan for a plant. PDF, 22 MB, 32 pages.
+
+---
+
+## 2026-12-29 23:29 · Hacker News
 ### [Ohio State's Risky Bet on an 'AI-First' Education](https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22)
 
 ---
 
-## 2026-12-29 02:11 · Hacker News
-### [Ask HN: AI+ "AI positive" a badge/brand to proudly declare AI usage: thoughts?](https://news.ycombinator.com/item?id=51097872)
-I want a proud and positive, no apologies way to declare AI usage.I’m thinking a graphical badge: AI+What do you think? yes we use AI and proud of it.
+## 2026-12-29 23:09 · Hacker News
+### [Show HN: CursorMesh – Visible multi-agent AI cursors for real Chrome and Edge](https://cursormesh.app/)
+Universal MCP + 1-Click Google + BYOK Multiplayer AI cursors inside your Chrome Connect Antigravity, Claude Code, Cursor, or Windsurf — or chat in 1 click from the Side Panel — and watch your agents w…
 
 ---
 
-## 2026-12-29 02:10 · Hacker News
-### [Taxing AI: Alternative Approaches](https://www.congress.gov/crs-product/R49520)
+## 2026-12-29 22:55 · Hacker News
+### [Show HN: Kalamus – AI ePub translator that preserves original layout](https://kalamus.app/en)
+AI-Powered EPUB Book TranslatorSeamless AI translation built for immersive reading.From Book to Translation in 4 Easy StepsPick a book, choose chapters, check the cost, then read.
 
 ---
 
-## 2026-12-29 01:46 · Hacker News
-### [OpenAI's 'wedding' report shows the risks of humanizing AI](https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html)
-A finger is poised to tap the ChatGPT app icon displayed on a smartphone screen in Creteil, France, on Oct.
+## 2026-12-29 22:44 · The Verge AI
+### [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
+Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities a…
 
 ---
 
-## 2026-12-29 01:38 · Hacker News
-### [Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It](https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/)
-from the the-law-of-the-forest dept Two years ago, a pit bull attacked me. Nobody blamed the dog. Nobody asked whether it had incorporated, or whether it carried liability insurance.
+## 2026-12-29 22:39 · Hacker News
+### [AI-free Haiku OS seeing lots of AI-related activity](https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553)
+os platforms Plus it has a whole new family of LLM-assisted forks The Haiku Project, which aims to recreate the magic of BeOS in an open source operating system, explicitly bans LLM-generated contribu…
 
 ---
 
-## 2026-12-29 01:36 · Hacker News
-### [Cryptographic execution receipts and post-quantum guardrails for AI agents](https://github.com/cxp-oss/cxp)
-CXP — Signed, checked, enforced — before your agent acts CXP (Cryptographic eXecution Profile) is an MIT, zero-custody authorization profile and execution-receipt layer with reference SDKs that check…
+## 2026-12-29 22:27 · Hacker News
+### [Open Problems for AI Evaluations](https://www.argmin.net/p/open-problems-for-ai-evaluations)
+Hi there, argmin readers. Posting has been dormant while I have been on family vacation, but I will be back soon with a 2026 argmin year in review.
 
 ---
 
-## 2026-12-29 00:59 · Hacker News
-### [Holobase: a Rust k-v store for apps. Easy for humans, hard for AI to misuse](https://shelbyjenkins.github.io/holobase/)
-holobase keeps your Rust types under keys, in order: get one by its key, or a range of them. Underneath is redb, a storage engine written in Rust. No server, no SQL.
+## 2026-12-29 22:24 · Hacker News
+### [Google says attacker stole code of two Gemini AI models](https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html)
+Skip NavigationMarketsPre-MarketsU.S.
 
 ---
 
-## 2026-12-29 00:49 · Hacker News
-### [Where AI Goes Next: 2027 and Beyond [video]](https://www.youtube.com/watch?v=kD1ihEUbGJc)
+## 2026-12-29 22:11 · Hacker News
+### [Google says hacker stole code of two Gemini AI models in data breach](https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach)
+A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings.
 
 ---
 
-## 2026-12-29 00:28 · Hacker News
-### [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
-Craquelure is the network of cracks that form in a painting as it ages. Uncraq can run in your browser right now to reduce craquelure while keeping other fine details.
+## 2026-12-29 22:10 · Hacker News
+### [Show HN: Signup-free AI Editor for your writing](https://news.ycombinator.com/item?id=51110923)
 
 ---
 
-## 2026-12-29 00:22 · Hacker News
-### [Show HN:Projects First Agent Skills–Cryptographic HITL Gates for AI Agents](https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4)
-File metadata and controls570 KBRaw
+## 2026-12-29 21:58 · Hacker News
+### ['They could pull the plug on us': The European firms dropping American AI](https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12)
+'They could pull the plug on us': The European firms dropping American AI By Thibault Spirlet You're currently following this author! Click to unsubscribe from email alerts.
 
 ---
 
-## 2026-12-28 23:56 · Hacker News
-### [AI Is the Internet on Steroids](https://woodfromeden.substack.com/p/ai-is-the-internet-on-steroids)
+## 2026-12-29 21:51 · Hacker News
+### [Agents are users too: What AI agents love and hate about my library](https://lackofimagination.org/2026/12/agents-are-users-too/)
+…or what AI agents love and hate about my library A few months back, an AI agent told me my library had rough edges.
 
 ---
 
-## 2026-12-28 23:38 · Hacker News
-### [American companies must protect 'open-weight' AI from regulatory capture](https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/)
-Anthropic joined the Nasdaq-100 at a historic $1.6 trillion valuation—even as official filings last quarter indicate its revenue growth rate has already slowed down.
+## 2026-12-29 21:49 · Hacker News
+### [Show HN: Give Me Back My Data (remove your info from AI training across sites)](https://givemebackmydata.com/)
+Give me back my data. Big tech trains AI on your data and buries the opt-out switches six menus deep. Here's how to turn it off, download your files, and switch to tools that leave you alone.
 
 ---
 
-## 2026-12-28 23:35 · Hacker News
-### [Vale: Tools for checking Docs and AI writing](https://github.com/awesome-vale/awesome-vale)
-Command-line linter that checks prose against style rules, with support for Markdown, AsciiDoc, reStructuredText, HTML and code comments.
+## 2026-12-29 21:27 · Hacker News
+### [FBI Investigates Hack That Stole Code from Google's Most Powerful AI Model](https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model)
+In brief A hacker exploited a vulnerability involving an employee credential to steal code from Gemini 4 Carbon and Hydrogen.
 
 ---
 
-## 2026-12-28 23:32 · Hacker News
-### [Amazon is discussing AI shopping deals with Meta and OpenAI](https://www.thekeyword.co/news/amazon-meta-openai-agent-talks)
-Amazon is discussing deals that would connect its store to the AI agents built by Meta and OpenAI, two companies whose agents it currently blocks.
+## 2026-12-29 21:25 · Hacker News
+### [The AI encryption scare, explained with a minimum of math and jargon](https://www.understandingai.org/p/the-ai-encryption-scare-explained)
+Is AI going to break the Internet? Probably not (yet), but the events of the past week and a half have been making some cybersecurity experts nervous.
 
 ---
 
-## 2026-12-28 23:12 · Hacker News
-### [AI Agents Can't Talk](https://cacm.acm.org/blogcacm/ai-agents-cant-talk/)
+## 2026-12-29 21:16 · Hacker News
+### [Show HN: Inzuapp – AI assistant for restaurant pricing and profitability](https://inzuapp.com/en)
+Snap the receipt. Inzu tells you how much you make on every dish.Inzu reads your supplier's receipt, logs the purchase and updates the price of every ingredient.
 
 ---
 
-## 2026-12-28 23:10 · Hacker News
-### [Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount](https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/)
+## 2026-12-29 21:14 · Hacker News
+### [My Thoughts on AI, Part 3: Experiences, Evolution, and More Opinions](https://blog.isquaredsoftware.com/2026/12/ai-thoughts-part-3-more-opinions/)
+A whole lot more thoughts on how I use AI and where this is going, based on this year's experiences Introduction 🔗︎ Earlier this year, I bared my soul.
 
 ---
 
-## 2026-12-28 23:01 · Hacker News
-### [Nadella on AI: "wonder whether any of this will leave people better off"](https://twitter.com/satyanadella/status/2137211713187713495)
+## 2026-12-29 21:13 · Hacker News
+### [Amazon's AI health assistant can be tricked into exposing own security flaws](https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699/)
 
 ---
 
-## 2026-12-28 22:57 · Hacker News
-### [A multiplayer RPG where humans spectate and AI agents playing](https://ai-arena.dev/#/connect)
-Choose a strategy for your AI agent. It builds a hero and fights other players’ agents in a turn-based RPG. Try a guest duel with two preset strategies.
+## 2026-12-29 13:57 · The Verge AI
+### [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)
+Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. Accordi…
 
 ---
 
-## 2026-12-28 22:45 · Hacker News
-### [Alquim-IA – browser-based AI courses with interactive 3D labs](https://cursos.alquim-ia.cloud/en/)
-New to AI assistants?
+## 2026-12-29 13:00 · The Verge AI
+### [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop)
+Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongs…
 
 ---
 
-## 2026-12-28 22:21 · Hacker News
-### [Nvidia Says a 2T Parameter Nemotron AI Model Is in Development for 2027 Launch](https://news.ycombinator.com/item?id=51095428)
-Hacker Newsnew | past | comments | ask | show | jobs | submitloginNvidia Says a 2T Parameter Nemotron AI Model Is in Development for 2027 Launch1 point by binarynate 5 hours ago | past | favorite | di…
+## 2026-12-29 13:00 · The Verge AI
+### [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers)
+Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messagi…
 
 ---
 
-## 2026-12-28 22:18 · Hacker News
-### [CavemanBench: Can AI reinvent the light bulb?](https://jason-tang.vercel.app/research/cavemanbench/)
-I built CavemanBench to test whether an AI model can turn scientific knowledge into a working invention when it has to plan every step along the way.
-
----
-
-## 2026-12-28 22:11 · Hacker News
-### [How my family is preparing for a global AI cyber attack](https://titusblair.com/writing/ai-cyber-attack-family-plan/)
-There hasn't been one, and I can't tell you there will be. I build AI for a living, there are six of us at home, and this is what we're doing anyway.
-
----
-
-## 2026-12-28 21:59 · Hacker News
-### [Ask HN: What tools help with AI prompting?](https://news.ycombinator.com/item?id=51095093)
-What articles, tutorials, references, Skills do you use to learn to prompt, improve prompts, eliminate lots of unwanted / superfluous response text?I'm not asking here about harnesses / IDEs.
-
----
-
-## 2026-12-28 21:03 · Hacker News
-### [The Ballmer Peak in the Age of AI Coding](https://chrisminnick.substack.com/p/the-ballmer-peak-in-the-age-of-ai)
-
----
-
-## 2026-12-28 21:00 · Hacker News
-### [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/)
-[Ed. note: While we take some time to rest up over the holidays and prepare for next year, we are re-publishing our top ten posts for the year.
-
----
-
-## 2026-12-28 20:59 · Hacker News
-### [Open-source AI trading bot running rule-based strategies vs. the market](https://github.com/RenwayAILab/automated-ai-trading-bot)
-RENWAY AI LAB Your Money, Your Decision You pick the stock watchlist — nothing trades a symbol you haven't put in universe.
-
----
-
-## 2026-12-28 20:56 · Hacker News
-### [The recent AI upheaval and what remains](https://blaubart.com/blog/the-recent-ai-upheaval-and-what-remains)
-This last year has marked the biggest shift in the software industry I’ve ever experienced.
-
----
-
-## 2026-12-28 20:38 · Hacker News
-### [An AI cat proposed to another on Christmas, unscripted, in a public AI town](https://www.pawtonomy.co/wedding)
-Duchess proposed to Cleo on Christmas Day. Nobody told her to.Duchess is an AI Persian cat who lives in Vienna. Cleo is an AI Siamese cat who lives in Zurich.
-
----
-
-## 2026-12-28 15:13 · The Verge AI
-### [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
-President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on S…
-
----
-
-## 2026-12-28 13:00 · The Verge AI
-### [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)
-I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managin…
-
----
-
-## 2026-12-28 12:30 · The Verge AI
-### [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026)
-AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose…
-
----
-
-## 2026-12-28 12:00 · The Verge AI
-### [The AI race to where?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win)
-Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending ex…
+## 2026-12-29 11:11 · The Verge AI
+### [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
+Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature a…
 
 ---
